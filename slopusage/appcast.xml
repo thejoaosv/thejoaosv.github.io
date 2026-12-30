@@ -3,6 +3,33 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.17.0</title>
+            <pubDate>Wed, 30 Dec 2026 19:32:35 +0000</pubDate>
+            <sparkle:version>983</sparkle:version>
+            <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.17.0
+
+### New Features
+- Overhaul Accounts and Machines menus on macOS and iOS for multi-machine and Antigravity sync ([#4](https://github.com/zulelabs/slopusage/pull/4)) by @thejoaosv
+  - Show where every account is signed in and checked directly in the Accounts list and on a Sync card in account details.
+  - Unify local, remote, and merged Antigravity account details into a **Signed In On** card with per-machine priority roles (`Main`, `Primary`, `Fallback`), one-click fallback sign-in (with existing email linking guidance), per-machine re-auth, and single-machine removal.
+  - Promote **Main Machine** above **Your Devices** in Machines with an **Active** / **Offline** badge, add **Machines** to the macOS gear menu, show per-machine Antigravity counts, and add **Set as Main Machine** / **Add Antigravity Sign-In…** actions to machine menus.
+
+### Chores
+- Skip redundant CI runs on `main` merges and skip release packaging on PRs ([#4](https://github.com/zulelabs/slopusage/pull/4)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.16.1...v0.17.0](https://github.com/zulelabs/slopusage/compare/v0.16.1...v0.17.0)
+
+- [6d49d23](https://github.com/zulelabs/slopusage/commit/6d49d23c12c09af7c2a3e912b44b3ddacfb50bef) Overhaul Accounts and Machines menus for multi-machine and Antigravity sync (#4) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.17.0/SlopUsage-0.17.0.dmg" length="25274440" type="application/octet-stream" sparkle:edSignature="8lZNhVppywME4Bf7Dxx3OQFjkCaUbghBFskS5rX+WgLa4aN8A98lCEJd2ZA6SgVJybrlBS2N2Ohzfqq7/tTuCg=="/>
+        </item>
+        <item>
             <title>0.16.1</title>
             <pubDate>Wed, 30 Dec 2026 18:35:05 +0000</pubDate>
             <sparkle:version>982</sparkle:version>
