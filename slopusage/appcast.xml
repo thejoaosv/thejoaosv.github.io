@@ -3,6 +3,30 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.17.1</title>
+            <pubDate>Wed, 30 Dec 2026 20:39:51 +0000</pubDate>
+            <sparkle:version>984</sparkle:version>
+            <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.17.1
+
+### Bug Fixes
+- Fix Machines UI wrapping on "Main Machine" and literal inflection markup in Antigravity device counts ([#5](https://github.com/zulelabs/slopusage/pull/5)) by @thejoaosv
+
+### Chores
+- Optimize local log scanning, ISO-8601 parsing, stats aggregation, model pricing, heatmap rendering, and main-machine sync ([#5](https://github.com/zulelabs/slopusage/pull/5)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.17.0...v0.17.1](https://github.com/zulelabs/slopusage/compare/v0.17.0...v0.17.1)
+
+- [9cbc885](https://github.com/zulelabs/slopusage/commit/9cbc885481d20bd27ac841302b7ecd82f4e43b50) Fix Machines UI wrapping/inflection and optimize scanning, stats, and main-machine sync (#5) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.17.1/SlopUsage-0.17.1.dmg" length="24916127" type="application/octet-stream" sparkle:edSignature="nZdHS8kZcQuGmHzQU07D9AB83z4+xoM+H8Q5VCtr6KLUOZKgBNESdrk1u2tiBx0YCa2WDCfT05driHOPfvWEAQ=="/>
+        </item>
+        <item>
             <title>0.17.0</title>
             <pubDate>Wed, 30 Dec 2026 19:32:35 +0000</pubDate>
             <sparkle:version>983</sparkle:version>
