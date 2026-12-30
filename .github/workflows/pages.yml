@@ -27,6 +27,7 @@ jobs:
           mkdir site
           cp -R slopusage site/
           sha256sum site/slopusage/appcast.xml | cut -d ' ' -f 1 > site/slopusage-appcast.sha256
+          cp site/slopusage-appcast.sha256 site/slopusage/appcast.sha256
           if [ -f slopusage-source-revision.txt ]; then
             cp slopusage-source-revision.txt site/
           fi
