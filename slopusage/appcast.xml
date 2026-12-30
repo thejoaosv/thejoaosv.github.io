@@ -3,6 +3,33 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.16.0</title>
+            <pubDate>Wed, 30 Dec 2026 17:38:22 +0000</pubDate>
+            <sparkle:version>981</sparkle:version>
+            <sparkle:shortVersionString>0.16.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.16.0
+
+### New Features
+- Route Z.ai (including claimable limit resets), immediate post-reset refreshes, and cross-platform Antigravity with multi-machine fallback through the main machine ([#2](https://github.com/zulelabs/slopusage/pull/2)) by @thejoaosv
+
+### Chores
+- Migrate CI and release workflows to Blacksmith ([#1](https://github.com/zulelabs/slopusage/pull/1)) by @blacksmith-sh
+- Keep the original SlopUsage update URL after repository transfer by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.15.0...v0.16.0](https://github.com/zulelabs/slopusage/compare/v0.15.0...v0.16.0)
+
+- [4c1c495](https://github.com/zulelabs/slopusage/commit/4c1c495d8609fa440e38ad45f81cffff00bf9870) Main machine Z.ai, immediate post-reset refresh, cross-platform Antigravity, and CI gating (#2) by @thejoaosv
+- [e41d5ed](https://github.com/zulelabs/slopusage/commit/e41d5ed9dc52fb243f43ef1ed72b6441a90085b1) Migrate workflows to Blacksmith (#1) by @blacksmith-sh
+- [e08fdd6](https://github.com/zulelabs/slopusage/commit/e08fdd6ec18ef28aabf0d874fcf40ab081e1af38) Keep the original SlopUsage update URL after transfer by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.16.0/SlopUsage-0.16.0.dmg" length="23992823" type="application/octet-stream" sparkle:edSignature="u+PuZnvgKcnbQGFUXHTGXMzfrZzZqcZs1IwAN1+2cKa6nzIDbcjUbsZu0RFngyruSQDQafqAPhw2oDajcWjTCQ=="/>
+        </item>
+        <item>
             <title>0.15.0</title>
             <pubDate>Wed, 30 Dec 2026 14:51:13 +0000</pubDate>
             <sparkle:version>978</sparkle:version>
