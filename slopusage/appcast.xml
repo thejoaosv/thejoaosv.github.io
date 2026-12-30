@@ -3,6 +3,27 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.16.1</title>
+            <pubDate>Wed, 30 Dec 2026 18:35:05 +0000</pubDate>
+            <sparkle:version>982</sparkle:version>
+            <sparkle:shortVersionString>0.16.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.16.1
+
+### Bug Fixes
+- Fix Antigravity private sign-in folder creation on Linux systems with `umask 0002` ([#3](https://github.com/zulelabs/slopusage/pull/3)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.16.0...v0.16.1](https://github.com/zulelabs/slopusage/compare/v0.16.0...v0.16.1)
+
+- [3cf43f6](https://github.com/zulelabs/slopusage/commit/3cf43f694322c89090ea087c9f9d78d3dbbf523d) fix: tighten group-writable Stats folder on Linux for Antigravity profiles (#3) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.16.1/SlopUsage-0.16.1.dmg" length="24004644" type="application/octet-stream" sparkle:edSignature="go/AGb8Qhrh5/7ImQHXsm8QaE5wiYLTmFf5hWG9wyhhpExky7mJ9XdIvstJdaG1FxU0KrYI61J6XFSZlfTydAA=="/>
+        </item>
+        <item>
             <title>0.16.0</title>
             <pubDate>Wed, 30 Dec 2026 17:38:22 +0000</pubDate>
             <sparkle:version>981</sparkle:version>
