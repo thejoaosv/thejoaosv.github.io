@@ -1,0 +1,301 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>SlopUsage</title>
+        <item>
+            <title>0.15.0</title>
+            <pubDate>Wed, 30 Dec 2026 14:51:13 +0000</pubDate>
+            <sparkle:version>978</sparkle:version>
+            <sparkle:shortVersionString>0.15.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Main Machine**: if one of your machines is always on, choose it in Settings → Machines, on a Mac or your iPhone. It checks your limits, renews your sign-ins and collects your stats, and all your devices get everything from it. When it's off, each device checks for itself as before. It can be a Mac, a Linux machine or a Windows PC with 0.15.0, so use **Update All** first. A Linux machine or Windows PC you choose gets your sign-ins, so choose one that only you use. [How it works](https://github.com/thejoaosv/slopusage/blob/main/docs/machines.md#choose-a-main-machine)
+
+### Fixed
+- An account you had signed in to on two devices no longer shows twice once they share. Removing a duplicate no longer removes both.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.14.0...v0.15.0](https://github.com/thejoaosv/slopusage/compare/v0.14.0...v0.15.0)
+
+- [783767d](https://github.com/thejoaosv/slopusage/commit/783767dbd429dd319ea65a6c253b0efcd0e4cc47) Add a main machine that checks the limits for all devices by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.15.0/SlopUsage-0.15.0.dmg" length="23872274" type="application/octet-stream" sparkle:edSignature="Wff5wYA15L32GTeh2sIbipZJf5PzIb8Fr5u1PFDxEUEnVXx+IxiE03wWqbZpTyervA8SxadskKcRCvVJSS1MAQ=="/>
+        </item>
+        <item>
+            <title>0.14.0</title>
+            <pubDate>Wed, 30 Dec 2026 11:49:17 +0000</pubDate>
+            <sparkle:version>977</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Share Between Machines**: one switch, in Settings → Machines, shares your accounts, sign-ins, limits and stats. It replaces Combine Stats and Share Sign-Ins. If you only had Combine Stats on, click **Share Sign-Ins** there to share those too.
+- **Your iPhone shows in Machines** once it connects, with when it was last seen.
+- **The iPhone app is redesigned** with the system's tabs, lists and sheets, larger text and full-width bars. It isn't on the App Store yet: [build it from source](https://github.com/thejoaosv/slopusage/blob/main/docs/iphone.md).
+
+### Fixed
+- A machine that is off now counts on devices that never reached it, such as a new iPhone. They get the newest usage another of your machines saved. Update SlopUsage on your machines for this.
+- Sharing that you turn on while Tailscale is off now starts once it connects.
+- A QR code for adding an iPhone closes once it is used.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.13.0...v0.14.0](https://github.com/thejoaosv/slopusage/compare/v0.13.0...v0.14.0)
+
+- [940ae27](https://github.com/thejoaosv/slopusage/commit/940ae2772c2d9e49d19f6d29f7b9c5ae2aefa8e1) Share everything with one switch, and redesign the iPhone app by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.14.0/SlopUsage-0.14.0.dmg" length="22832101" type="application/octet-stream" sparkle:edSignature="9mUAR3RPeEKn9W+iBmVu+MroMuHy/+oWn70J0Qp8qJeJgVrQsN0sfF2V3bwkcRxTLh8UzLv5LcqtsGB/KOJBAA=="/>
+        </item>
+        <item>
+            <title>0.13.0</title>
+            <pubDate>Wed, 30 Dec 2026 02:06:28 +0000</pubDate>
+            <sparkle:version>976</sparkle:version>
+            <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Share Sign-Ins**, in Settings → Machines. Sign in to an account once, and its limits work on all your Macs and your iPhone, even with the others off. It is off until you turn it on. A new device joins with a code or your approval, and sign-ins go encrypted from device to device over Tailscale. Update SlopUsage on your Linux and Windows machines too, and they pass sign-ins along without being able to read them. Antigravity and CLIProxyAPI accounts aren't shared.
+- **SlopUsage for iPhone**: your limits, and the stats of all your machines over Tailscale, in an app with widgets. It isn't on the App Store yet: [build it from source](https://github.com/thejoaosv/slopusage/blob/main/docs/iphone.md).
+
+### Fixed
+- API spend in Stats no longer changes between launches. Models without a price from their maker took a random reseller's. Your totals may shift once after this update.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.12.4...v0.13.0](https://github.com/thejoaosv/slopusage/compare/v0.12.4...v0.13.0)
+
+- [aad82221](https://github.com/thejoaosv/slopusage/commit/aad82221a0af4cc01f2d228bf1fd5ad8c0331255) Test uploads on Windows at a size Swift can send there by @thejoaosv
+- [63917ac7](https://github.com/thejoaosv/slopusage/commit/63917ac74509f1f3011f7abe1d804d92b4f106f8) Fill in the address when a code is scanned from Settings by @thejoaosv
+- [ad6a4a22](https://github.com/thejoaosv/slopusage/commit/ad6a4a229b27d44b06c174528e3a853ff0b4a805) Build the iPhone app with Xcode 26 too by @thejoaosv
+- [bf2534b9](https://github.com/thejoaosv/slopusage/commit/bf2534b96a4e913dd17956b7f843b6e6b50414ff) Share sign-ins between the user's Macs and iPhones by @thejoaosv
+- [81274cba](https://github.com/thejoaosv/slopusage/commit/81274cba9ec157b0d84380d2841a4e3e35196132) Let the iPhone finish a sign-in by @thejoaosv
+- [c1171ab4](https://github.com/thejoaosv/slopusage/commit/c1171ab4a58166fcf6a1859f0b5f983b43d946be) Add an iPhone app with widgets, and share a Mac's limits with it by @thejoaosv
+- [d802d7d6](https://github.com/thejoaosv/slopusage/commit/d802d7d6b5954d1129b6591bbc2ffe7c270005b6) Price a model the same after every launch by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.13.0/SlopUsage-0.13.0.dmg" length="22659920" type="application/octet-stream" sparkle:edSignature="N6GlDhO7DjKLiX+xWHTf7Fi78cZeYJtTRhO525I7VP9925hCZF+fNuVw6DyGD76xiei/iJulTQfgL3rvQNjODg=="/>
+        </item>
+        <item>
+            <title>0.12.4</title>
+            <pubDate>Tue, 29 Dec 2026 20:02:51 +0000</pubDate>
+            <sparkle:version>969</sparkle:version>
+            <sparkle:shortVersionString>0.12.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- Windows PCs can update again. Microsoft Defender mistook the update for malware and blocked it. SlopUsage now replaces its own files, without PowerShell.
+
+A Windows PC on 0.12.3 or older can't get this by itself. Run the setup command there once more, in PowerShell:
+
+```powershell
+irm https://thejoaosv.github.io/slopusage/install.ps1 | iex
+```
+
+---
+
+### Changelog
+**Full Changelog**: [v0.12.3...v0.12.4](https://github.com/thejoaosv/slopusage/compare/v0.12.3...v0.12.4)
+
+- [65b580b](https://github.com/thejoaosv/slopusage/commit/65b580b3c47c1d7306aa3ec2fae7aef704a6631c) Update the Windows tool without PowerShell by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.12.4/SlopUsage-0.12.4.dmg" length="22380034" type="application/octet-stream" sparkle:edSignature="Jupiw5XXIDNT4UGdwax6f22imO5+aISN/cpfeWBT09+HwuiZR7BBm08oOns1sW5mV5eONTnZU3G8xYlaNK67Bw=="/>
+        </item>
+        <item>
+            <title>0.12.3</title>
+            <pubDate>Tue, 29 Dec 2026 19:04:46 +0000</pubDate>
+            <sparkle:version>968</sparkle:version>
+            <sparkle:shortVersionString>0.12.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- The blue arrow button at the bottom of the panel now shows for every update: this Mac, your other machines, or both. One click updates all of them, and SlopUsage restarts on this Mac last.
+- The **Update Available** banner no longer covers the dashboard. To read what's new before you install, use **Check for Updates…** in the gear menu.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.12.2...v0.12.3](https://github.com/thejoaosv/slopusage/compare/v0.12.2...v0.12.3)
+
+- [196f01c](https://github.com/thejoaosv/slopusage/commit/196f01c52648957a242f9b534434158355caf352) Offer every update from the footer button, and drop the banner by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.12.3/SlopUsage-0.12.3.dmg" length="22380269" type="application/octet-stream" sparkle:edSignature="2zvuDxZZ3mbXlTtUefvr0Zyj3PF9rOWANtQSRhk2UjVvST3DYMmpPsKurr2EXJ2NgW47WMqdqCOB9vcvlnbYDg=="/>
+        </item>
+        <item>
+            <title>0.12.2</title>
+            <pubDate>Tue, 29 Dec 2026 18:31:18 +0000</pubDate>
+            <sparkle:version>967</sparkle:version>
+            <sparkle:shortVersionString>0.12.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- When another of your machines runs an older SlopUsage, a blue arrow button shows at the bottom of the panel. Click it to update them all, and **Machines** opens to show how each one goes.
+- Opening the panel now checks which version your machines run, so an outdated one shows within seconds.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.12.1...v0.12.2](https://github.com/thejoaosv/slopusage/compare/v0.12.1...v0.12.2)
+
+- [b2b6083](https://github.com/thejoaosv/slopusage/commit/b2b60834a24e1ea135c7a31dcbe2778ecd29f3e2) Offer to update the other machines from the footer by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.12.2/SlopUsage-0.12.2.dmg" length="22421135" type="application/octet-stream" sparkle:edSignature="IY9BDOW6l9qCWAEFdkg2LXWkv1s+dpEmlwSkAJhlXgYAughfxGFbSlOrf9dYAQ/TnLDstDdfzdhNNIibcAGxDA=="/>
+        </item>
+        <item>
+            <title>0.12.1</title>
+            <pubDate>Tue, 29 Dec 2026 17:25:31 +0000</pubDate>
+            <sparkle:version>966</sparkle:version>
+            <sparkle:shortVersionString>0.12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- The button beside the gear no longer flashes when you switch tabs. It stretches smoothly from the copy button to **Customize** and back.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.12.0...v0.12.1](https://github.com/thejoaosv/slopusage/compare/v0.12.0...v0.12.1)
+
+- [9d3b13d](https://github.com/thejoaosv/slopusage/commit/9d3b13da8e8b4a933389036d0a4a2840b04ab617) Stretch the footer button between tabs instead of replacing it by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.12.1/SlopUsage-0.12.1.dmg" length="21575634" type="application/octet-stream" sparkle:edSignature="vxgggH25SMu4IotRHjX25lINjmKOOCvO8zUw2Eii79c1CASFpgPY34YsDU8PPFcvbYD6tP1CLH89dr0BDsMeAA=="/>
+        </item>
+        <item>
+            <title>0.12.0</title>
+            <pubDate>Tue, 29 Dec 2026 15:10:13 +0000</pubDate>
+            <sparkle:version>965</sparkle:version>
+            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Update every machine at once**: Machines has its own page that shows each machine's version, with a button that updates them all. A machine needs 0.12.0 or later before the button can update it, so this helps from the next release on.
+- **Customize now controls All Usage**: uncheck a row to hide it, and drag rows from anywhere to reorder them. Hidden rows stay listed in Customize, so you can bring them back.
+- **Simpler Settings**: one grouped list, with Accounts and Machines at the top.
+
+### Changed
+- Customize no longer picks what the menu bar shows. The menu bar starts with session and weekly limits, and keeps what you already chose. To add or remove a reading, right-click it in All Usage and choose **Show in Menu Bar**.
+- The Wrapped banner shows on every tab until you open it once, then only in Stats.
+- Daily Heatmap and Top Providers start on Tokens.
+
+### Fixed
+- An update found earlier no longer stops the app from looking for a newer one. **Install Update** now installs the newest version.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.11.0...v0.12.0](https://github.com/thejoaosv/slopusage/compare/v0.11.0...v0.12.0)
+
+- [38fc33a](https://github.com/thejoaosv/slopusage/commit/38fc33aa9265d95f37e1590e01e809c13acff503) Import FoundationNetworking in the machine tests, for Linux and Windows by @thejoaosv
+- [f41d0ef](https://github.com/thejoaosv/slopusage/commit/f41d0ef2f2765ad67533ed651007cda5f646558a) Manage machines in one place, and make Customize control All Usage by @thejoaosv
+- [dc506d7](https://github.com/thejoaosv/slopusage/commit/dc506d76fc230f3f811f09d5926236de4d47fdf5) Use one Mac job in CI, and retry when GitHub has no runner by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.12.0/SlopUsage-0.12.0.dmg" length="21570689" type="application/octet-stream" sparkle:edSignature="A5mutd+KdzTovNic1E3MWr8LmAc4ewMyDpANG8dOyj/do/NWZGrqNVH6iDsL4DuZg/S7xSX9ZUbnHs0xlQq+DQ=="/>
+        </item>
+        <item>
+            <title>0.11.0</title>
+            <pubDate>Tue, 29 Dec 2026 12:26:44 +0000</pubDate>
+            <sparkle:version>962</sparkle:version>
+            <sparkle:shortVersionString>0.11.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Wrapped**: your year with AI, played as a short story in its own window. In December and January, open it from the banner at the top of the Stats tab.
+- It shows your tokens, providers, main model, cost at API prices, machines, busiest hour, longest streak, biggest day, and a title you earned.
+- It ends with a picture you can copy or save. The picture leaves out what you spent and the names of your machines, and Wrapped is made on your Mac.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.10.1...v0.11.0](https://github.com/thejoaosv/slopusage/compare/v0.10.1...v0.11.0)
+
+- [71bf60e](https://github.com/thejoaosv/slopusage/commit/71bf60e18353e225a587040432200e40adad2691) Add Wrapped, a year in review with a card to share by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.11.0/SlopUsage-0.11.0.dmg" length="21191043" type="application/octet-stream" sparkle:edSignature="821c8KFZzKbhRvpsmPeXaFHYPfzGp2LZAuuxCwaZfclro+G1bXHP2ijwMEW1APrXYWWXqe+CronpzX/CghZNDA=="/>
+        </item>
+        <item>
+            <title>0.10.1</title>
+            <pubDate>Tue, 29 Dec 2026 12:02:36 +0000</pubDate>
+            <sparkle:version>961</sparkle:version>
+            <sparkle:shortVersionString>0.10.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Improved
+- **Easier to find settings**: Settings has a new **Stats** tab, with Machines at the top and local log scanning below it. Both were in Advanced.
+- Privacy Mode is now in General, and Theme and Time Format are in Display.
+- New screenshots of every main tab in the README.
+
+---
+
+### Changelog
+**Full Changelog**: [v0.10.0...v0.10.1](https://github.com/thejoaosv/slopusage/compare/v0.10.0...v0.10.1)
+
+- [f11d06a](https://github.com/thejoaosv/slopusage/commit/f11d06a24b456495d6055a4119a560d247ee7c7e) Give Stats and Machines their own Settings tab, and retake the screenshots by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.10.1/SlopUsage-0.10.1.dmg" length="19889596" type="application/octet-stream" sparkle:edSignature="CqG/HjwytETQE4ckVLfpMUfs5v2b7ryGBb3jb8uIfY7hdvUc/RVwLeezUlyy2ac/bwc0SIjB7NlAyR4TCbK7Cw=="/>
+        </item>
+        <item>
+            <title>0.10.0</title>
+            <pubDate>Tue, 29 Dec 2026 11:06:26 +0000</pubDate>
+            <sparkle:version>960</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### New
+- **Combine stats from all your machines**: Stats can now add up your Macs, Linux machines and Windows PCs over [Tailscale](https://tailscale.com). A menu picks All Machines, This Mac, or any other machine.
+- **One command to set up**: turn on Settings → Advanced → Machines → Combine Stats, then copy the command and run it once on each Linux or Windows machine. It installs a small background tool that updates itself.
+- **Private**: only token counts, models and costs are shared, directly between machines on your own Tailscale account. Prompts, answers, and file and project names never leave a machine.
+
+### Improved
+- The first Stats count is much faster and uses far less memory: 29 seconds instead of almost 7 minutes on a large set of logs.
+
+### Good to know
+- Combine Stats is off until you turn it on. Every machine needs Tailscale and the same Tailscale account.
+- On Windows, the tool starts when you sign in.
+- The build for ARM Linux hasn't been tried on a real machine yet.
+
+More in [Combine stats from several machines](https://github.com/thejoaosv/slopusage/blob/main/docs/machines.md).
+
+---
+
+### Changelog
+**Full Changelog**: [v0.9.0...v0.10.0](https://github.com/thejoaosv/slopusage/compare/v0.9.0...v0.10.0)
+
+- [a51f8cb](https://github.com/thejoaosv/slopusage/commit/a51f8cbefe81d066ccba9660d535040fbe5c7169) Print plain quotes from the tool, and remove its data on Windows by @thejoaosv
+- [00958e4](https://github.com/thejoaosv/slopusage/commit/00958e4d5de26f1924fcd179c10d5a369de9d164) Install on Windows without an administrator prompt by @thejoaosv
+- [565593a](https://github.com/thejoaosv/slopusage/commit/565593a1f99bbfe7eed7b6ece06629c238523ac4) Let a CI run number the tool, to try its updates by @thejoaosv
+- [cdf1aa1](https://github.com/thejoaosv/slopusage/commit/cdf1aa163c2dafec5e91de166878fa98fa274922) Build the tool's sockets with glibc and on Windows by @thejoaosv
+- [e1ee3f5](https://github.com/thejoaosv/slopusage/commit/e1ee3f5bd9ce11419af646a635523a20a955691e) Combine stats from all your machines over Tailscale by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.10.0/SlopUsage-0.10.0.dmg" length="19870469" type="application/octet-stream" sparkle:edSignature="Y8NEXrjqJdxuz6kCaVtLC3JUaltS1m9pf0nkDvZw+Cqw02bEFlmbz2pnSxjBNlB8PiIpdWfUI8DMQcatym0dDA=="/>
+        </item>
+        <item>
+            <title>0.9.0</title>
+            <pubDate>Tue, 29 Dec 2026 02:56:54 +0000</pubDate>
+            <sparkle:version>955</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first release of SlopUsage, a fork of [OpenUsage](https://github.com/robinebers/openusage) 0.8.3.
+
+### New
+- **Stats tab**: streaks, tokens, spend at API prices, peak days, your most used providers and models, and a 16-week heatmap.
+- **Local logs**: Stats counts Claude Code, Codex, GitHub Copilot CLI, OpenCode, Antigravity, Pi, Muse and Grok. You can turn this off in Settings → Advanced.
+- **Stats card**: copy a picture of your stats to share.
+- **Liquid Glass**: glass footer buttons and tab selector on macOS 26, plus a slightly see-through panel on macOS 27.
+- **New name and logo**.
+
+### Changed
+- Removed all analytics and crash reporting.
+
+### Good to know
+- SlopUsage installs next to OpenUsage and doesn't take over its accounts, so add yours again in the app.
+- The first Stats scan can take several minutes if you have a lot of logs.
+- Requires macOS 15 or later, on Apple silicon or Intel.
+
+]]></description>
+            <enclosure url="https://github.com/thejoaosv/slopusage/releases/download/v0.9.0/SlopUsage-0.9.0.dmg" length="19268610" type="application/octet-stream" sparkle:edSignature="7aNxoR8RgSlnm7rWxaW/oSXT3/pGY2gTwBVTyn4CGIRQyh2nNz73GczcQXp5ygJSu2tzVoUHuGYP1qHseiRWAQ=="/>
+        </item>
+    </channel>
+</rss>

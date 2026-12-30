@@ -1,0 +1,37 @@
+name: Deploy SlopUsage update feed
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Assemble site
+        run: |
+          mkdir site
+          cp -R slopusage site/
+          sha256sum site/slopusage/appcast.xml | cut -d ' ' -f 1 > site/slopusage-appcast.sha256
+          if [ -f slopusage-source-revision.txt ]; then
+            cp slopusage-source-revision.txt site/
+          fi
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
