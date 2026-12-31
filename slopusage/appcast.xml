@@ -3,6 +3,31 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.17.3</title>
+            <pubDate>Thu, 31 Dec 2026 13:25:26 +0000</pubDate>
+            <sparkle:version>990</sparkle:version>
+            <sparkle:shortVersionString>0.17.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.17.3
+
+### Bug Fixes
+- Fix bogus `Refresh timed out after 120s` banners after macOS sleep/wake or iOS background suspension by switching refresh deadlines to `SuspendingClock`, stopping foreground refresh cleanly on backgrounding, and clearing transient non-rate-limit backoffs on resume ([#9](https://github.com/zulelabs/slopusage/pull/9)) by @thejoaosv
+- Make iOS background refresh (`BGAppRefreshTask`) fast and budget-aware so limits and widgets stay fresh in the background, and fix an iOS launch crash from submitting background refresh before handler registration ([#9](https://github.com/zulelabs/slopusage/pull/9), [#10](https://github.com/zulelabs/slopusage/pull/10)) by @thejoaosv
+- Fix false `isn’t answering` main-machine and linked-Mac warnings by guarding cancellation before recording status, retrying once on transient iOS Tailscale wake failures, and re-probing `/v1/limits` on resume and in Machines ([#11](https://github.com/zulelabs/slopusage/pull/11)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.17.2...v0.17.3](https://github.com/zulelabs/slopusage/compare/v0.17.2...v0.17.3)
+
+- [bcace97](https://github.com/zulelabs/slopusage/commit/bcace972c36375be808ac6c9610a42acf79a4428) Recover main machine and linked Mac status cleanly on resume and in Machines (#11) by @thejoaosv
+- [98ce3a9](https://github.com/zulelabs/slopusage/commit/98ce3a93ae6ebf3a15d8461a8ab7341a148b55ba) Fix iOS launch crash from submitting BGAppRefreshTask in App.init (#10) by @thejoaosv
+- [c293606](https://github.com/zulelabs/slopusage/commit/c293606610ac1b0b76ca4a4d80a2b8033c61a99b) Fix iOS background refresh lifecycle and suspension timeouts (#9) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.17.3/SlopUsage-0.17.3.dmg" length="25497088" type="application/octet-stream" sparkle:edSignature="3hmAsBE6t15yRIVyBs4HvYbBNhNy3hz8oWyOn8ksQ5IPPF2EU2kUa32Ovpy55Z2F/qWBsmzo9YT/VB4dsrGQDg=="/>
+        </item>
+        <item>
             <title>0.17.2</title>
             <pubDate>Thu, 31 Dec 2026 00:04:17 +0000</pubDate>
             <sparkle:version>987</sparkle:version>
