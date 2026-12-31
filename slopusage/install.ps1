@@ -1,7 +1,7 @@
 # Installs the SlopUsage tool on Windows and starts it, so this PC's stats show on the user's Mac:
-#   irm https://thejoaosv.github.io/slopusage/install.ps1 | iex
+#   irm https://zulelabs.github.io/slopusage/install.ps1 | iex
 # It updates itself. To remove it:
-#   & ([scriptblock]::Create((irm https://thejoaosv.github.io/slopusage/install.ps1))) -Uninstall
+#   & ([scriptblock]::Create((irm https://zulelabs.github.io/slopusage/install.ps1))) -Uninstall
 # Plain ASCII, because Windows PowerShell 5 misreads anything else from the web.
 param([switch]$Uninstall, [string]$Allow = "")
 
@@ -33,7 +33,7 @@ if (-not (Test-Path "$env:ProgramFiles\Tailscale\tailscale.exe")) {
 }
 
 # SLOPUSAGE_DOWNLOAD_URL tries a build that isn't released. Windows on ARM runs this version too.
-$from = if ($env:SLOPUSAGE_DOWNLOAD_URL) { $env:SLOPUSAGE_DOWNLOAD_URL } else { "https://github.com/thejoaosv/slopusage/releases/latest/download" }
+$from = if ($env:SLOPUSAGE_DOWNLOAD_URL) { $env:SLOPUSAGE_DOWNLOAD_URL } else { "https://github.com/zulelabs/slopusage/releases/latest/download" }
 $file = "slopusage-windows-x86_64.zip"
 $temp = Join-Path ([IO.Path]::GetTempPath()) ("slopusage-" + [Guid]::NewGuid())
 New-Item -ItemType Directory $temp | Out-Null

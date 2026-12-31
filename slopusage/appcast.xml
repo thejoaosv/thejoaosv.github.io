@@ -3,6 +3,36 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.17.2</title>
+            <pubDate>Thu, 31 Dec 2026 00:04:17 +0000</pubDate>
+            <sparkle:version>987</sparkle:version>
+            <sparkle:shortVersionString>0.17.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.17.2
+
+### Bug Fixes
+- Fix iOS Limits widget ranking so exhausted (`0% left`) and critical limits surface first, suppress blocked sibling windows when a broader limit is exhausted, and include remote Antigravity accounts and main-machine reads ([#6](https://github.com/zulelabs/slopusage/pull/6)) by @thejoaosv
+- Remove redundant Antigravity account counts from Machines rows on macOS and iOS ([#6](https://github.com/zulelabs/slopusage/pull/6)) by @thejoaosv
+
+### New Features
+- Add adaptive dark olive-charcoal and light lime-sage gradient backgrounds across the iOS app and Home Screen widgets ([#6](https://github.com/zulelabs/slopusage/pull/6)) by @thejoaosv
+
+### Chores
+- Launch the GitHub Pages landing page at `zulelabs.github.io/slopusage/` with all 16 provider SVG logos, overhaul `README.md` with a Privacy & Local-First section and refreshed macOS/iOS visuals, and remove unused OpenUsage leftovers ([#6](https://github.com/zulelabs/slopusage/pull/6), [#7](https://github.com/zulelabs/slopusage/pull/7), [#8](https://github.com/zulelabs/slopusage/pull/8)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.17.1...v0.17.2](https://github.com/zulelabs/slopusage/compare/v0.17.1...v0.17.2)
+
+- [c95aaf2](https://github.com/zulelabs/slopusage/commit/c95aaf293b71f8f6b030fb46e5eab1d9331c6c02) Simplify GitHub Pages site with provider SVG logos and slimmer iPhone frames (#8) by @thejoaosv
+- [5bfdc5f](https://github.com/zulelabs/slopusage/commit/5bfdc5f83edc971db5a559d42ad4317f5ea0efb6) Unify iPhone frames and Dynamic Islands across hero and iOS assets (#7) by @thejoaosv
+- [bc33ebc](https://github.com/zulelabs/slopusage/commit/bc33ebc568c5bd617cab7ea7733f27b388fda0a8) Fix iOS widgets, add gradient iOS theme, launch GitHub Pages site, overhaul README, and clean up OpenUsage leftovers (#6) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.17.2/SlopUsage-0.17.2.dmg" length="24905912" type="application/octet-stream" sparkle:edSignature="/qi+jeWWTA7j1TrSzY32Eulislioy9+NHF8cxh7aGABmH3PaF62ut2rTUBurBI0IBAxxG7hcK8jQCDroN2vGDw=="/>
+        </item>
+        <item>
             <title>0.17.1</title>
             <pubDate>Wed, 30 Dec 2026 20:39:51 +0000</pubDate>
             <sparkle:version>984</sparkle:version>

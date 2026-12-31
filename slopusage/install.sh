@@ -1,6 +1,6 @@
 #!/bin/sh
 # Installs the SlopUsage tool on Linux and starts it, so this machine's stats show on the user's Mac:
-#   curl -fsSL https://thejoaosv.github.io/slopusage/install.sh | sh
+#   curl -fsSL https://zulelabs.github.io/slopusage/install.sh | sh
 # It updates itself. To remove it, end the command with `| sh -s -- --uninstall`.
 # `--allow <login>` answers that Tailscale login, for a machine with a Tailscale tag.
 set -eu
@@ -55,7 +55,7 @@ main() {
     || fail "this machine needs Tailscale. Run “curl -fsSL https://tailscale.com/install.sh | sh”, then “sudo tailscale up”, and try again."
 
   # SLOPUSAGE_DOWNLOAD_URL tries a build that isn't released.
-  from="${SLOPUSAGE_DOWNLOAD_URL:-https://github.com/thejoaosv/slopusage/releases/latest/download}"
+  from="${SLOPUSAGE_DOWNLOAD_URL:-https://github.com/zulelabs/slopusage/releases/latest/download}"
   file="slopusage-linux-$arch.tar.gz"
   tmp="$(mktemp -d)"
   trap 'rm -rf "$tmp"' EXIT
