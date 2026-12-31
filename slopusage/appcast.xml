@@ -3,6 +3,27 @@
     <channel>
         <title>SlopUsage</title>
         <item>
+            <title>0.17.4</title>
+            <pubDate>Thu, 31 Dec 2026 19:01:04 +0000</pubDate>
+            <sparkle:version>991</sparkle:version>
+            <sparkle:shortVersionString>0.17.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## v0.17.4
+
+### Bug Fixes
+- Improve All Usage Left/Used clarity with an iOS segmented picker and inline mode labels, animate all progress bars, pace marks, values, and Priority rings together on toggle, and remove the redundant `Add Antigravity Sign-In…` item from Machines menus ([#12](https://github.com/zulelabs/slopusage/pull/12)) by @thejoaosv
+
+---
+
+### Changelog
+**Full Changelog**: [v0.17.3...v0.17.4](https://github.com/zulelabs/slopusage/compare/v0.17.3...v0.17.4)
+
+- [88d099e](https://github.com/zulelabs/slopusage/commit/88d099e16752e2c7cb54647b8c379f91393e3a6e) Improve All Usage Left/Used clarity, animate all bars, and clean up Machines menu (#12) by @thejoaosv
+
+]]></description>
+            <enclosure url="https://github.com/zulelabs/slopusage/releases/download/v0.17.4/SlopUsage-0.17.4.dmg" length="25523361" type="application/octet-stream" sparkle:edSignature="+TFdfHqPq33xNddUmSbW/V9aZKtJltffpD5Tdzx6b9OuXWG6827+UfgsbWVogtdUSYPyh6oPJktC7AHn/T6JBA=="/>
+        </item>
+        <item>
             <title>0.17.3</title>
             <pubDate>Thu, 31 Dec 2026 13:25:26 +0000</pubDate>
             <sparkle:version>990</sparkle:version>
